@@ -1,0 +1,173 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  padding:30px;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+}
+
+header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+header h1{
+  font-size:40px;
+  color:#38bdf8;
+}
+
+header p{
+  color:#94a3b8;
+  margin-top:10px;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:25px;
+  box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.card h2{
+  margin-bottom:20px;
+  color:#38bdf8;
+}
+
+.jadwal-box{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.jadwal{
+  background:#334155;
+  padding:20px;
+  border-radius:15px;
+  flex:1;
+  min-width:200px;
+  transition:0.3s;
+}
+
+.jadwal:hover{
+  transform:translateY(-5px);
+  background:#475569;
+}
+
+.jadwal span{
+  display:inline-block;
+  margin-top:10px;
+  background:#38bdf8;
+  color:black;
+  padding:5px 10px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:15px;
+  text-align:left;
+}
+
+th{
+  background:#334155;
+}
+
+tr{
+  background:#1e293b;
+}
+
+.hadir{
+  color:#22c55e;
+  font-weight:bold;
+}
+
+.izin{
+  color:#facc15;
+  font-weight:bold;
+}
+
+.alpha{
+  color:#ef4444;
+  font-weight:bold;
+}
+
+.stats{
+  display:grid;
+  gap:20px;
+}
+
+.bar{
+  width:100%;
+  background:#334155;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.fill{
+  padding:10px;
+  text-align:right;
+  font-weight:bold;
+}
+
+.makro{
+  width:85%;
+  background:#3b82f6;
+}
+
+.mikro{
+  width:78%;
+  background:#8b5cf6;
+}
+
+.mekanik{
+  width:92%;
+  background:#22c55e;
+}
+
+.objektif{
+  width:88%;
+  background:#f97316;
+}
+
+textarea{
+  width:100%;
+  height:120px;
+  border:none;
+  border-radius:15px;
+  padding:15px;
+  margin-bottom:15px;
+  resize:none;
+  background:#334155;
+  color:white;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:12px;
+  background:#38bdf8;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#0ea5e9;
+}

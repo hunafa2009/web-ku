@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ML Squad Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>ML SQUAD MANAGER</h1>
+      <p>Jadwal Main • Presensi • Statistik Player</p>
+    </header>
+
+    <section class="card">
+      <h2>Jadwal Main</h2>
+
+      <div class="jadwal-box">
+        <div class="jadwal">
+          <h3>Senin</h3>
+          <p>20:00 WIB</p>
+          <span>Rank Push</span>
+        </div>
+
+        <div class="jadwal">
+          <h3>Rabu</h3>
+          <p>21:00 WIB</p>
+          <span>Scrim</span>
+        </div>
+
+        <div class="jadwal">
+          <h3>Jumat</h3>
+          <p>19:30 WIB</p>
+          <span>Turnamen</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Absensi Kehadiran</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>iqram</td>
+            <td class="hadir">Hadir</td>
+          </tr>
+
+          <tr>
+            <td>jibril</td>
+          <td class="hadir">hadir</td>
+          </tr>
+
+          <tr>
+            <td>potter</td>
+            <td class="izin">Izin</td>
+          </tr>
+
+          <tr>
+            <td>zyntra</td>
+            <td class="alpha">Alpha</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Statistik Player</h2>
+
+      <div class="stats">
+
+        <div class="box">
+          <h3>Makro</h3>
+          <div class="bar">
+            <div class="fill makro">85%</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>Mikro</h3>
+          <div class="bar">
+            <div class="fill mikro">78%</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>Mekanik</h3>
+          <div class="bar">
+            <div class="fill mekanik">92%</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>Objektif</h3>
+          <div class="bar">
+            <div class="fill objektif">88%</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Catatan Tim</h2>
+
+      <textarea placeholder="Tulis strategi, hero banned, draft pick, dll..."></textarea>
+
+      <button onclick="saveNote()">Simpan Catatan</button>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
